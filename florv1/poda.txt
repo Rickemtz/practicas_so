@@ -1,0 +1,62 @@
+
+[=== PODANDO RAÍZ ===]
+-> Matando raíz (PID: 43263)
+Árbol de procesos:
+           |-florv1(43264)-+-florv1(43265)---florv1(43267)-+-florv1(43269)
+           |               |                               `-florv1(43270)
+           |               `-florv1(43266)---florv1(43268)-+-florv1(43271)
+           |                                               `-florv1(43272)
+
+[=== PODANDO PÉTALOS ===]
+-> Matando pétalo (PID: 43269)
+Árbol de procesos:
+           |-florv1(43264)-+-florv1(43265)---florv1(43267)-+-florv1(43269)
+           |               |                               `-florv1(43270)
+           |               `-florv1(43266)---florv1(43268)-+-florv1(43271)
+           |                                               `-florv1(43272)
+-> Matando pétalo (PID: 43270)
+Árbol de procesos:
+           |-florv1(43264)-+-florv1(43265)---florv1(43267)-+-florv1(43269)
+           |               |                               `-florv1(43270)
+           |               `-florv1(43266)---florv1(43268)-+-florv1(43271)
+           |                                               `-florv1(43272)
+-> Matando pétalo (PID: 43271)
+Árbol de procesos:
+           |-florv1(43264)-+-florv1(43265)---florv1(43267)-+-florv1(43269)
+           |               |                               `-florv1(43270)
+           |               `-florv1(43266)---florv1(43268)-+-florv1(43271)
+           |                                               `-florv1(43272)
+-> Matando pétalo (PID: 43272)
+Árbol de procesos:
+           |-florv1(43264)-+-florv1(43265)---florv1(43267)-+-florv1(43269)
+           |               |                               `-florv1(43270)
+           |               `-florv1(43266)---florv1(43268)-+-florv1(43271)
+           |                                               `-florv1(43272)
+
+[=== PODANDO CENTROS ===]
+-> Matando centro (PID: 43264)
+Árbol de procesos:
+           |-florv1(43265)---florv1(43267)-+-florv1(43269)
+           |                               `-florv1(43270)
+           |-florv1(43266)---florv1(43268)-+-florv1(43271)
+           |                               `-florv1(43272)
+-> Matando centro (PID: 43267)
+Árbol de procesos:
+           |-florv1(43265)---florv1(43267)
+           |-florv1(43266)---florv1(43268)-+-florv1(43271)
+           |                               `-florv1(43272)
+-> Matando centro (PID: 43268)
+Árbol de procesos:
+           |-florv1(43265)---florv1(43267)
+           |-florv1(43266)---florv1(43268)
+
+[=== PODANDO TALLOS ===]
+-> Matando tallo (PID: 43266)
+Árbol de procesos:
+           |-florv1(43265)---florv1(43267)
+-> Matando tallo (PID: 43265)
+Árbol de procesos:
+-> Matando tallo (PID: 43263)
+Árbol de procesos:
+
+[FLOR COMPLETAMENTE PODADA]

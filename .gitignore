@@ -1,0 +1,39 @@
+# Compiled binaries
+calculadoras/exec/suma
+calculadoras/exec/resta
+calculadoras/exec/multiplicacion
+calculadoras/exec/division
+calculadoras/exec/modulo
+calculadoras/exec/mainexec
+calculadoras/fork_y_vfork/vf/fork/calc_fork
+calculadoras/fork_y_vfork/vf/vfork/vfork
+florv1/florv1
+florv1/florexec/florexec
+florv1/florexec/petalo
+florv1/florexec/rama_primaria
+florv1/florexec/rama_secundaria
+memj/memoria\ compartida/memcom
+memj/memoria\ compartida/promedio
+memj/memoria\ compartida/maxima
+memj/memoria\ compartida/minima
+memj/memoria\ compartida/aprobados
+memj/memoria\ compartida/reprobados
+Practica_sockets/servidor
+Practica_sockets/cliente
+exam2/mem
+exam2/sockets
+
+# Zip archives (source code already present)
+*.zip
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Editor files
+.vscode/
+*.swp
+*~
+
+# Internal skill file
+SKILL.md
